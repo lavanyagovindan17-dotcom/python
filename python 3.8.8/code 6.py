@@ -1,0 +1,16 @@
+x=5
+y=10
+print(bool(x==y))
+x=None
+print(bool(x))
+x={}
+print(bool(x))
+x=()
+print(bool(x))
+x=4
+print(bool(x))
+x='geeksforgeeks'
+print(bool(x))
+x=5
+y=5
+print(bool(x!=y))

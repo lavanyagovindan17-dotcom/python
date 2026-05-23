@@ -1,0 +1,8 @@
+a=int(input("tamil:"))
+b=int(input("english"))
+c=int(input("maths:"))
+d=int(input("science:"))
+e=int(input("social:"))
+f=(a+b+c+d+e)
+print(f)
+print(f/5)
